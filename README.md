@@ -1,4 +1,4 @@
-# Hi, I'm **Ankit Cheripally** Associate Developer at Planon Software | Java Full Stack & AI Automation Builder (Hyderabad, India)
+# Hi, I'm **Ankit Cheripally**, an Associate Developer at Planon Software | Java Full Stack & AI Automation Builder (Hyderabad, India)
 
 Backend-focused software engineer building production-style Java web platforms and AI-assisted automation. B.Tech major project **InsuRisk** was peer-reviewed and published in **IJARCS Vol. 16, Issue III (May–June 2025), Paper ID: 7240**.
 
