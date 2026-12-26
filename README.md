@@ -8,7 +8,7 @@ B.Tech in Computer Science & Engineering (Cyber Security), SNIST, 2021–2025.
 
 ### [InsuRisk](https://github.com/AnkitCheripally/InsuRisk)
 
-My individual B.Tech major project — an insurance policy platform built from scratch in Java, independent of my employer. Customers browse and buy policies; admins manage the catalogue. The part I'm proudest of is a custom reflection-based auto-ORM: annotated model classes are inspected at startup and the MySQL schema is generated from them, with no Hibernate and no hand-written DDL. There's also an optional MetaMask payment hook on the purchase flow (progressive enhancement — the app works without a wallet).
+An independent insurance policy platform built from scratch in Java, independent of my employer. Customers browse and buy policies; admins manage the catalogue. The part I'm proudest of is a custom reflection-based auto-ORM: annotated model classes are inspected at startup and the MySQL schema is generated from them, with no Hibernate and no hand-written DDL. There's also an optional MetaMask payment hook on the purchase flow (progressive enhancement — the app works without a wallet).
 
 Java 8 · Maven · Jersey JAX-RS · JSP/Servlets · Tomcat 9 · MySQL 8 · GitHub Actions CI
 
