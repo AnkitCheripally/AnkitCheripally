@@ -1,38 +1,29 @@
 # Ankit Cheripally
 
-**Java full-stack developer building backend-heavy products.**
+I am an Associate Developer at Planon Software in Hyderabad. At work I write Java 11 and 23 against SQL and Oracle, with JUnit and Selenium for tests. I joined Planon as a tester intern in July 2024 and moved into development in August 2025.
 
-Associate Developer at Planon Software, based in Hyderabad, India. I work on enterprise Java applications and enjoy building independent products end to end.
-
-B.Tech in Computer Science & Engineering (Cyber Security), SNIST, 2021–2025.
-
-**Currently:** Building CardPool and exploring AI-assisted development.
+B.Tech in Computer Science and Engineering (Cyber Security), SNIST, 2021 to 2025.
 
 ## Projects
 
-### [InsuRisk](https://github.com/AnkitCheripally/InsuRisk)
+### InsuRisk
 
-An independent insurance policy platform built from scratch in Java, independent of my employer. Custom Reflection-based auto-ORM generates the MySQL schema at startup — no Hibernate, no Spring.
+An insurance web app I built on my own in Java 8, with Maven, Jersey JAX-RS, JSP and Servlets, Tomcat 9 and MySQL 8. Instead of Hibernate, I wrote a small reflection based ORM that reads annotations on the model classes and creates the MySQL tables at startup. Buying a policy can open a MetaMask payment popup if the browser extension is installed. There is no smart contract behind it.
 
-Java 8 · Maven · Jersey JAX-RS · JSP/Servlets · Tomcat 9 · MySQL 8 · GitHub Actions CI
+Published in IJARCS in 2025. CI runs on GitHub Actions.
 
-### [CardPool](https://github.com/AnkitCheripally/cardpool)
+### CardPool
 
-An independent shared card-offer platform I'm building with Spring Boot, React, and a Chrome extension, with an ACID double-entry ledger.
+A shared card offer platform I am building with Java 21 and Spring Boot on the backend, React and TypeScript on the frontend, and a Chrome extension for checkout pages. Money moves through a double entry ledger with holds and idempotency keys, so a failed payment releases the hold instead of leaving a half finished debit. Cards are stored only as tokenized, masked references. It runs in sandbox mode today. Live money needs a licensed payment partner, which is the next gate.
 
-Spring Boot · React · Chrome extension
+## What I use
 
-## Achievements
+At Planon: Java 11 and 23, SQL, Oracle, JUnit, HTML, JavaScript, Selenium, Copilot Agent Builder, Claude Code.
 
-- InsuRisk published in IJARCS (2025)
-- NPTEL Ethical Hacking — IIT Kharagpur (2023)
+In my own projects: Java 8 and 21, Spring Boot, React, TypeScript, Maven, Jersey, Tomcat, MySQL, PostgreSQL, Docker, GitHub Actions.
 
-## What I work with
+## Other
 
-- **At work (Planon Software):** Java 11/23, SQL, Oracle, JUnit, HTML, JavaScript, Selenium, and AI-assisted development workflows
-- **In personal projects:** Java 8, Maven, Jersey JAX-RS, JSP/Servlets, Tomcat, MySQL, Spring Boot, React
-- **Exploring:** AI-assisted content tooling (Remotion, Three.js, Blender Python) — experiments so far, not production work
+NPTEL Ethical Hacking certificate, IIT Kharagpur, 2023.
 
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/ankitcheripally) · Hyderabad, India
+LinkedIn: https://www.linkedin.com/in/ankitcheripally
